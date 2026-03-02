@@ -11,7 +11,9 @@
 
 if [[ -z $BUFFER ]]; then
   echo ""
-  if git rev-parse --is-inside-work-tree &> /dev/null; then
+  if [[ "$(git rev-parse --is-bare-repository 2> /dev/null)" == "true" ]]; then
+    eval "$MAGIC_ENTER_OTHER_COMMAND"
+  elif git rev-parse --is-inside-work-tree &> /dev/null; then
     eval "$MAGIC_ENTER_GIT_COMMAND"
   else
     eval "$MAGIC_ENTER_OTHER_COMMAND"
