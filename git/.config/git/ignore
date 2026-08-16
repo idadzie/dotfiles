@@ -412,5 +412,6 @@ zsdoc/data
 .mrbob.ini
 
 # Odoo config
+.odoo-*
 .odoorc
 odoo.cfg
