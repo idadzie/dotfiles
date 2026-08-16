@@ -53,8 +53,8 @@ zinit as'null' wait lucid light-mode for \
 zinit as'null' from'gh-r' lucid for \
   mv'eza* -> eza' sbin'**/eza' eza-community/eza \
   mv'jq* -> jq' sbin jqlang/jq \
-  mv'shfmt* -> shfmt' sbin @mvdan/sh \
-  mv'countdown* -> countdown' ver'v1.0.0' sbin antonmedv/countdown
+  mv'shfmt* -> shfmt' sbin'shfmt' @mvdan/sh \
+  mv'countdown* -> countdown' ver'v1.0.0' sbin'countdown' antonmedv/countdown
 
 zi for \
     from'gh-r' \
